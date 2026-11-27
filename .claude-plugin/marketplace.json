@@ -112,6 +112,14 @@
         "path": "plugins/kordoc"
       },
       "description": "한국 공문서 툴킷: HWP·HWPX·PDF 읽기, HWPX 공문서 생성·서식 채우기 (chrisryugj/kordoc 비공개 사본, MIT)"
+    },
+    {
+      "name": "paseo-session",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/duddudcns/paseo-session.git"
+      },
+      "description": "Paseo 앱에 부모 없는 독립 세션 탭을 추가하는 스킬"
     }
   ]
 }
