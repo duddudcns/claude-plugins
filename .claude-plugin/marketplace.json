@@ -120,6 +120,14 @@
         "url": "https://github.com/duddudcns/paseo-session.git"
       },
       "description": "Paseo 앱에 부모 없는 독립 세션 탭을 추가하는 스킬"
+    },
+    {
+      "name": "improve",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/duddudcns/autoimprove.git"
+      },
+      "description": "평가 기준을 먼저 만들고 후보를 격리된 복사본에서 하나씩 시험해, 잡음보다 크게 이긴 것만 채택하는 개선 순환 (비공개 저장소, 프로토타입)"
     }
   ]
 }
